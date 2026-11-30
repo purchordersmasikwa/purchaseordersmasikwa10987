@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document Notification</title>
+<style>
+    /* Placeholders — replace before sending. */
+    .ph { color:#1f5f9d; background:#eef4fa; border-bottom:1px dashed #a9c4dc; border-radius:2px; padding:0 2px; }
+    @media (max-width:600px) {
+        .card   { border-radius:0 !important; }
+        .px     { padding-left:22px !important; padding-right:22px !important; }
+        .hd     { padding:18px 22px !important; }
+        .h1     { font-size:22px !important; line-height:29px !important; }
+        .wordmark { width:150px !important; height:41px !important; }
+        .pill   { display:none !important; }
+    }
+</style>
+</head>
+
+<body style="margin:0; padding:0; background:#f3f5f7; font-family:Arial, Helvetica, sans-serif; color:#252a30;">
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3f5f7; margin:0; padding:35px 15px;">
+<tr>
+<td align="center">
+
+    <!-- Main Container -->
+    <table class="card" width="620" cellpadding="0" cellspacing="0" border="0"
+           style="width:100%; max-width:620px; background:#ffffff; border:1px solid #e1e5e8; border-radius:8px; overflow:hidden;">
+
+        <!-- Header -->
+        <tr>
+            <td class="hd" style="padding:24px 32px; border-bottom:1px solid #e8ebee; background:#ffffff;">
+
+                <table width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+
+                    <td valign="middle">
+                        <img src="data:image/jpeg;base64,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" alt="LPT Realty" width="190" height="52" class="wordmark"
+                             style="display:block; width:190px; height:52px; border:0; outline:none; text-decoration:none;">
+                    </td>
+
+                    <td align="right" valign="middle">
+                        <div class="pill" style="display:inline-block; padding:7px 11px; border:1px solid #dfe3e7; border-radius:5px; font-size:11px; color:#626b73;">
+                            DOCUMENT NOTICE
+                        </div>
+                    </td>
+
+                </tr>
+                </table>
+
+            </td>
+        </tr>
+
+
+        <!-- Main Content -->
+        <tr>
+            <td class="px" style="padding:38px 40px 30px 40px;">
+
+                <h1 class="h1" style="margin:12px 0 20px 0; font-size:27px; line-height:34px; font-weight:600; color:#1f2933;">
+                    A document has been shared with you
+                </h1>
+
+                <!-- Document Information -->
+                <table width="100%" cellpadding="0" cellspacing="0" border="0"
+                       style="background:#f7f8fa; border:1px solid #e4e7ea; border-radius:6px; margin-top:24px;">
+
+                    <tr>
+                        <td style="padding:18px 20px;">
+
+                            <div style="font-size:11px; font-weight:bold; color:#7a838c; text-transform:uppercase; letter-spacing:.8px;">
+                                Subject
+                            </div>
+
+                            <div style="font-size:17px; font-weight:600; color:#252a30; margin-top:7px;">
+                                Updated Payment Policy; NDA Required
+                            </div>
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td style="padding:0 20px;">
+                            <div style="height:1px; background:#e2e5e8;"></div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td style="padding:18px 20px;">
+
+                            <div style="font-size:11px; font-weight:bold; color:#7a838c; text-transform:uppercase; letter-spacing:.8px;">
+                                Document Reference
+                            </div>
+
+                            <div style="font-size:14px; color:#353c43; margin-top:7px; word-break:break-word;">
+                                <span class="ph">[NDA-2026-0000]</span>
+                            </div>
+
+                        </td>
+                    </tr>
+
+                </table>
+
+
+                <!-- Detail -->
+                <p style="margin:26px 0 0 0; font-size:15px; line-height:24px; color:#59636d;">
+                    The updated NDA on file for your account is due for renewal and must be signed before your next scheduled payment is released.
+                </p>
+
+
+                <!-- Action -->
+                <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:30px;">
+                <tr>
+                    <td align="center">
+
+                        <!-- Replace this link with your own signing page before sending. -->
+                        <a href="https://lptrealty.com/"
+                           style="display:inline-block;
+                                  background:#1f5f9d;
+                                  color:#ffffff;
+                                  text-decoration:none;
+                                  font-size:14px;
+                                  font-weight:bold;
+                                  padding:14px 30px;
+                                  border-radius:5px;
+                                  border:1px solid #1f5f9d;">
+                            REVIEW AND SIGN NDA
+                        </a>
+
+                    </td>
+                </tr>
+                </table>
+
+            </td>
+        </tr>
+
+
+        <!-- Confidentiality Notice -->
+        <tr>
+            <td class="px" style="padding:22px 40px; background:#fafbfc; border-top:1px solid #e7eaed;">
+
+                <div style="font-size:11px; font-weight:bold; color:#626b73; text-transform:uppercase; letter-spacing:.8px; margin-bottom:8px;">
+                    Confidentiality Notice
+                </div>
+
+                <div style="font-size:11px; line-height:18px; color:#858d95;">
+                    This communication and any accompanying documents may contain confidential information intended solely for the designated recipient. If you received this notification in error, please notify the sender and do not distribute or reproduce the contents.
+                </div>
+
+            </td>
+        </tr>
+
+
+        <!-- Footer -->
+        <tr>
+            <td class="px" style="padding:18px 40px; background:#ffffff; border-top:1px solid #eef0f2;">
+
+                <div style="font-size:11px; line-height:18px; color:#9aa1a8;">
+                    &copy; 2026 LPT Realty &middot; All rights reserved.
+                </div>
+
+            </td>
+        </tr>
+
+    </table>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
